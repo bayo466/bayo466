@@ -4,7 +4,7 @@ Just a guy passionate about cybersecurity, algorithmic problem-solving, and soft
 
 ---
 
-### 📂 My Repositories
+###  My Repositories
 
 Here is a collection of my projects and coursework:
 
